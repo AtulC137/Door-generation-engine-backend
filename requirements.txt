@@ -1,0 +1,24 @@
+# API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Database
+psycopg2-binary>=2.9.9
+
+# OpenAI
+openai>=1.12.0
+
+# Embeddings & vector search
+faiss-cpu>=1.7.4
+numpy>=1.26.0
+
+# Utilities
+python-dotenv>=1.0.0
+Pillow>=10.2.0
+
+# Door Homography Visualizer (new path)
+opencv-python>=4.9.0
+
+# Door engine (YOLO doorway detection)
+ultralytics>=8.0.0
